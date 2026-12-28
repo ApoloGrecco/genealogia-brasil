@@ -1,6 +1,6 @@
 # Bahia
 
-Guia escrito a partir de pesquisa real, em dezembro de 2026.
+Guia escrito a partir de pesquisa real, em dezembro de 2026. O aviso sobre os casamentos de Jiquiriçá é de [ApoloGrecco](https://github.com/ApoloGrecco).
 
 ## Pela internet
 
